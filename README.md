@@ -1,3 +1,20 @@
+# Kestrel mirror: CachyOS kernel recipe
+
+This repository is a verbatim mirror of the [CachyOS `linux-cachyos`
+PKGBUILD](https://github.com/CachyOS/linux-cachyos), kept so the upstream recipe
+Kestrel derives from is one clone away and diffs stay readable.
+
+Kestrel does not build from this repository. `linux-kestrel`
+([`kestrel-distro/kernel`](https://github.com/kestrel-distro/kernel)) adapts the
+recipe under `packaging/local`: Clang ThinLTO, `x86-64-v3`, full preemption,
+1000 Hz, sched_ext, DAMON and NTSYNC, plus the Kestrel per-task hint patch. That
+repository also vendors a copy of this recipe in `upstream/linux-cachyos/` and
+pins the versions it was adapted from in `PINS.md`.
+
+Upstream CachyOS kernel documentation follows.
+
+---
+
 <div align="center">
   <img src="https://github.com/CachyOS/calamares-config/blob/grub-3.2/etc/calamares/branding/cachyos/logo.png" width="64" alt="CachyOS logo"></img>
   <br/>
